@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-01T06:47:02.470339+08:00",
+  "generated_at": "2026-12-02T15:07:21.625210+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-01T06:47:01.394720+08:00",
+  "history_refresh_generated_at": "2026-12-02T15:07:20.650928+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,11 +68,11 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 16,
+  "signal_count": 7,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 12,
-    "volume_breakout_v1": 1,
-    "trend_pullback_v1": 3,
+    "bottom_reversal_v1": 2,
+    "volume_breakout_v1": 0,
+    "trend_pullback_v1": 5,
     "short_rebound_v1": 0
   },
   "signals": [
@@ -81,17 +81,37 @@
       "name": "中国平安",
       "strategy_id": "trend_pullback_v1",
       "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-11-30",
-      "reference_close": 55.8,
+      "signal_date": "2026-12-01",
+      "reference_close": 56.2,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 54.468,
-        "ma60": 53.9218,
-        "ma120": 53.0788,
-        "volume_ratio20": 1.602,
+        "ma20": 54.5485,
+        "ma60": 53.9282,
+        "ma120": 53.1015,
+        "volume_ratio20": 0.832,
         "prior_60d_close_high": 58.24,
         "observed_120d_to_40d_drawdown_pct": 15.053
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600519",
+      "name": "贵州茅台",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-01",
+      "reference_close": 1481.06,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 1452.262,
+        "ma60": 1352.4103,
+        "ma120": 1312.2533,
+        "volume_ratio20": 0.884,
+        "prior_60d_close_high": 1485.75,
+        "observed_120d_to_40d_drawdown_pct": 17.044
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null
@@ -101,15 +121,15 @@
       "name": "有研新材",
       "strategy_id": "bottom_reversal_v1",
       "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 43.89,
+      "signal_date": "2026-12-01",
+      "reference_close": 45.24,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 38.451,
-        "ma60": 42.5637,
-        "ma120": 44.9085,
-        "volume_ratio20": 1.405,
+        "ma20": 39.1265,
+        "ma60": 42.4557,
+        "ma120": 45.042,
+        "volume_ratio20": 1.486,
         "prior_60d_close_high": 51.72,
         "observed_120d_to_40d_drawdown_pct": 54.524
       },
@@ -117,281 +137,81 @@
       "forward_performance": null
     },
     {
-      "code": "600584",
-      "name": "长电科技",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 57.84,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 51.9665,
-        "ma60": 59.7923,
-        "ma120": 71.3925,
-        "volume_ratio20": 1.68,
-        "prior_60d_close_high": 75.75,
-        "observed_120d_to_40d_drawdown_pct": 59.199
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "002463",
-      "name": "沪电股份",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 95.9,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 82.033,
-        "ma60": 104.4305,
-        "ma120": 115.4963,
-        "volume_ratio20": 1.263,
-        "prior_60d_close_high": 128.25,
-        "observed_120d_to_40d_drawdown_pct": 54.633
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "002475",
-      "name": "立讯精密",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 51.02,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 48.821,
-        "ma60": 50.2242,
-        "ma120": 55.8244,
-        "volume_ratio20": 1.523,
-        "prior_60d_close_high": 57.62,
-        "observed_120d_to_40d_drawdown_pct": 42.91
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "300604",
-      "name": "长川科技",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 238.56,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 184.4195,
-        "ma60": 219.2958,
-        "ma120": 251.0265,
-        "volume_ratio20": 1.777,
-        "prior_60d_close_high": 284.27,
-        "observed_120d_to_40d_drawdown_pct": 61.013
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "300364",
-      "name": "中文在线",
+      "code": "601398",
+      "name": "工商银行",
       "strategy_id": "trend_pullback_v1",
       "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-11-30",
-      "reference_close": 25.61,
+      "signal_date": "2026-12-01",
+      "reference_close": 9.07,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 25.1875,
-        "ma60": 24.8303,
-        "ma120": 24.1116,
-        "volume_ratio20": 1.137,
-        "prior_60d_close_high": 29.39,
-        "observed_120d_to_40d_drawdown_pct": 33.805
+        "ma20": 8.906,
+        "ma60": 8.5092,
+        "ma120": 8.0323,
+        "volume_ratio20": 0.998,
+        "prior_60d_close_high": 9.4,
+        "observed_120d_to_40d_drawdown_pct": 14.12
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null
     },
     {
-      "code": "300548",
-      "name": "长芯博创",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 134.73,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 113.838,
-        "ma60": 168.0407,
-        "ma120": 188.1627,
-        "volume_ratio20": 1.454,
-        "prior_60d_close_high": 243.99,
-        "observed_120d_to_40d_drawdown_pct": 68.127
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688256",
-      "name": "寒武纪",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 1144.99,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 920.494,
-        "ma60": 981.7845,
-        "ma120": 1115.2595,
-        "volume_ratio20": 1.363,
-        "prior_60d_close_high": 1136.01,
-        "observed_120d_to_40d_drawdown_pct": 53.703
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688498",
-      "name": "源杰科技",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 816.0,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 647.751,
-        "ma60": 1118.8337,
-        "ma120": 1328.0019,
-        "volume_ratio20": 1.435,
-        "prior_60d_close_high": 1838.56,
-        "observed_120d_to_40d_drawdown_pct": 71.865
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688072",
-      "name": "拓荆科技",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 606.0,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 503.7995,
-        "ma60": 574.3677,
-        "ma120": 634.6467,
-        "volume_ratio20": 1.462,
-        "prior_60d_close_high": 730.3,
-        "observed_120d_to_40d_drawdown_pct": 58.091
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688012",
-      "name": "中微公司",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 286.02,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 248.3315,
-        "ma60": 288.8852,
-        "ma120": 330.7076,
-        "volume_ratio20": 1.639,
-        "prior_60d_close_high": 367.0,
-        "observed_120d_to_40d_drawdown_pct": 59.934
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688361",
-      "name": "中科飞测",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 288.91,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 247.304,
-        "ma60": 293.8022,
-        "ma120": 313.159,
-        "volume_ratio20": 1.225,
-        "prior_60d_close_high": 386.99,
-        "observed_120d_to_40d_drawdown_pct": 56.425
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-11-30",
-      "reference_close": 135.68,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 116.1355,
-        "ma60": 113.6103,
-        "ma120": 125.6573,
-        "volume_ratio20": 1.659,
-        "prior_60d_close_high": 134.42,
-        "observed_120d_to_40d_drawdown_pct": 46.24
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
-      "strategy_id": "volume_breakout_v1",
-      "strategy_name": "趋势放量突破",
-      "signal_date": "2026-11-30",
-      "reference_close": 135.68,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 116.1355,
-        "ma60": 113.6103,
-        "ma120": 125.6573,
-        "volume_ratio20": 1.659,
-        "prior_60d_close_high": 134.42,
-        "observed_120d_to_40d_drawdown_pct": 46.24
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
+      "code": "600900",
+      "name": "长江电力",
       "strategy_id": "trend_pullback_v1",
       "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-11-30",
-      "reference_close": 135.68,
+      "signal_date": "2026-12-01",
+      "reference_close": 31.26,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 116.1355,
-        "ma60": 113.6103,
-        "ma120": 125.6573,
-        "volume_ratio20": 1.659,
-        "prior_60d_close_high": 134.42,
-        "observed_120d_to_40d_drawdown_pct": 46.24
+        "ma20": 30.5945,
+        "ma60": 29.4605,
+        "ma120": 28.6896,
+        "volume_ratio20": 0.857,
+        "prior_60d_close_high": 31.96,
+        "observed_120d_to_40d_drawdown_pct": 12.155
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601857",
+      "name": "中国石油",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-01",
+      "reference_close": 12.55,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 12.518,
+        "ma60": 12.1092,
+        "ma120": 11.205,
+        "volume_ratio20": 0.756,
+        "prior_60d_close_high": 14.02,
+        "observed_120d_to_40d_drawdown_pct": 21.322
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "300408",
+      "name": "三环集团",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-01",
+      "reference_close": 79.8,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 71.0825,
+        "ma60": 95.1637,
+        "ma120": 111.1194,
+        "volume_ratio20": 1.877,
+        "prior_60d_close_high": 130.96,
+        "observed_120d_to_40d_drawdown_pct": 65.855
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null

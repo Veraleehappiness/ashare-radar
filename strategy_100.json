@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-03T19:50:23.306101+08:00",
+  "generated_at": "2026-12-05T02:12:52.172669+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-03T19:50:21.972408+08:00",
+  "history_refresh_generated_at": "2026-12-05T02:12:50.680518+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,13 +68,114 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 0,
+  "signal_count": 5,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 0,
+    "bottom_reversal_v1": 1,
     "volume_breakout_v1": 0,
-    "trend_pullback_v1": 0,
+    "trend_pullback_v1": 4,
     "short_rebound_v1": 0
   },
-  "signals": [],
+  "signals": [
+    {
+      "code": "600127",
+      "name": "金健米业",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-04",
+      "reference_close": 9.47,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 9.321,
+        "ma60": 11.8147,
+        "ma120": 9.2116,
+        "volume_ratio20": 1.292,
+        "prior_60d_close_high": 16.75,
+        "observed_120d_to_40d_drawdown_pct": 55.073
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601398",
+      "name": "工商银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-04",
+      "reference_close": 9.16,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 9.013,
+        "ma60": 8.557,
+        "ma120": 8.0707,
+        "volume_ratio20": 1.279,
+        "prior_60d_close_high": 9.4,
+        "observed_120d_to_40d_drawdown_pct": 13.909
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600900",
+      "name": "长江电力",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-04",
+      "reference_close": 31.15,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 30.806,
+        "ma60": 29.586,
+        "ma120": 28.7751,
+        "volume_ratio20": 1.061,
+        "prior_60d_close_high": 31.96,
+        "observed_120d_to_40d_drawdown_pct": 10.853
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601988",
+      "name": "中国银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-04",
+      "reference_close": 7.3,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 7.275,
+        "ma60": 6.9635,
+        "ma120": 6.4712,
+        "volume_ratio20": 1.027,
+        "prior_60d_close_high": 7.55,
+        "observed_120d_to_40d_drawdown_pct": 12.021
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-04",
+      "reference_close": 7.76,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 7.647,
+        "ma60": 7.2973,
+        "ma120": 6.9175,
+        "volume_ratio20": 1.328,
+        "prior_60d_close_high": 8.02,
+        "observed_120d_to_40d_drawdown_pct": 13.4
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    }
+  ],
   "performance_evidence": "not tested — signals are hypotheses only"
 }

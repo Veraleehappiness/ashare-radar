@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-08T07:06:24.343156+08:00",
+  "generated_at": "2026-12-09T05:30:36.386007+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-08T07:06:23.038739+08:00",
+  "history_refresh_generated_at": "2026-12-09T05:30:35.417860+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,50 +68,70 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 2,
+  "signal_count": 3,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 1,
+    "bottom_reversal_v1": 2,
     "volume_breakout_v1": 0,
-    "trend_pullback_v1": 1,
-    "short_rebound_v1": 0
+    "trend_pullback_v1": 0,
+    "short_rebound_v1": 1
   },
   "signals": [
     {
-      "code": "600519",
-      "name": "贵州茅台",
-      "strategy_id": "trend_pullback_v1",
-      "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-12-07",
-      "reference_close": 1532.88,
+      "code": "600418",
+      "name": "江淮汽车",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-08",
+      "reference_close": 19.14,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 1463.0735,
-        "ma60": 1365.5223,
-        "ma120": 1320.0766,
-        "volume_ratio20": 1.069,
-        "prior_60d_close_high": 1513.0,
-        "observed_120d_to_40d_drawdown_pct": 16.629
+        "ma20": 18.2075,
+        "ma60": 19.9298,
+        "ma120": 21.8967,
+        "volume_ratio20": 1.55,
+        "prior_60d_close_high": 27.47,
+        "observed_120d_to_40d_drawdown_pct": 50.522
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null
     },
     {
-      "code": "300570",
-      "name": "太辰光",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-12-07",
-      "reference_close": 135.31,
+      "code": "600127",
+      "name": "金健米业",
+      "strategy_id": "short_rebound_v1",
+      "strategy_name": "短期超跌反弹",
+      "signal_date": "2026-12-08",
+      "reference_close": 9.11,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 111.5285,
-        "ma60": 155.6288,
-        "ma120": 172.6929,
-        "volume_ratio20": 1.513,
-        "prior_60d_close_high": 229.35,
-        "observed_120d_to_40d_drawdown_pct": 68.029
+        "ma20": 9.1135,
+        "ma60": 11.6792,
+        "ma120": 9.2622,
+        "volume_ratio20": 1.123,
+        "prior_60d_close_high": 16.75,
+        "observed_120d_to_40d_drawdown_pct": 55.073
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600664",
+      "name": "哈药股份",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-08",
+      "reference_close": 5.14,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 4.943,
+        "ma60": 6.0622,
+        "ma120": 5.9631,
+        "volume_ratio20": 1.565,
+        "prior_60d_close_high": 9.08,
+        "observed_120d_to_40d_drawdown_pct": 55.172
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null

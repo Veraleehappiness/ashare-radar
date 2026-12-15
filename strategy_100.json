@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-12T10:41:07.981817+08:00",
+  "generated_at": "2026-12-15T14:54:13.646427+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-12T10:41:07.160368+08:00",
+  "history_refresh_generated_at": "2026-12-15T14:54:12.752936+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,30 +68,110 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 3,
+  "signal_count": 6,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 1,
+    "bottom_reversal_v1": 4,
     "volume_breakout_v1": 0,
     "trend_pullback_v1": 2,
     "short_rebound_v1": 0
   },
   "signals": [
     {
-      "code": "600519",
-      "name": "贵州茅台",
-      "strategy_id": "trend_pullback_v1",
-      "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-12-11",
-      "reference_close": 1542.0,
+      "code": "600418",
+      "name": "江淮汽车",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-14",
+      "reference_close": 19.15,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 1483.358,
-        "ma60": 1380.3757,
-        "ma120": 1328.6919,
-        "volume_ratio20": 1.193,
-        "prior_60d_close_high": 1532.88,
-        "observed_120d_to_40d_drawdown_pct": 15.57
+        "ma20": 18.1075,
+        "ma60": 19.8602,
+        "ma120": 21.4549,
+        "volume_ratio20": 1.594,
+        "prior_60d_close_high": 27.47,
+        "observed_120d_to_40d_drawdown_pct": 47.631
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601127",
+      "name": "赛力斯",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-14",
+      "reference_close": 41.25,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 40.425,
+        "ma60": 43.4077,
+        "ma120": 49.3971,
+        "volume_ratio20": 1.602,
+        "prior_60d_close_high": 52.33,
+        "observed_120d_to_40d_drawdown_pct": 41.686
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600127",
+      "name": "金健米业",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-14",
+      "reference_close": 9.62,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 8.9265,
+        "ma60": 11.3422,
+        "ma120": 9.3772,
+        "volume_ratio20": 1.54,
+        "prior_60d_close_high": 16.75,
+        "observed_120d_to_40d_drawdown_pct": 55.073
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600036",
+      "name": "招商银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-14",
+      "reference_close": 42.85,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 42.774,
+        "ma60": 42.3245,
+        "ma120": 40.5358,
+        "volume_ratio20": 0.774,
+        "prior_60d_close_high": 44.0,
+        "observed_120d_to_40d_drawdown_pct": 6.205
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600664",
+      "name": "哈药股份",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-14",
+      "reference_close": 5.21,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 4.8675,
+        "ma60": 5.9053,
+        "ma120": 6.0268,
+        "volume_ratio20": 1.362,
+        "prior_60d_close_high": 9.08,
+        "observed_120d_to_40d_drawdown_pct": 55.172
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null
@@ -101,37 +181,17 @@
       "name": "九阳股份",
       "strategy_id": "trend_pullback_v1",
       "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-12-11",
-      "reference_close": 37.67,
+      "signal_date": "2026-12-14",
+      "reference_close": 38.35,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 36.0325,
-        "ma60": 23.8855,
-        "ma120": 16.2157,
-        "volume_ratio20": 0.905,
+        "ma20": 36.5175,
+        "ma60": 24.3623,
+        "ma120": 16.4657,
+        "volume_ratio20": 0.859,
         "prior_60d_close_high": 46.37,
-        "observed_120d_to_40d_drawdown_pct": 65.279
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "000592",
-      "name": "平潭发展",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-12-11",
-      "reference_close": 6.99,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 6.0165,
-        "ma60": 6.9815,
-        "ma120": 6.7335,
-        "volume_ratio20": 1.703,
-        "prior_60d_close_high": 9.09,
-        "observed_120d_to_40d_drawdown_pct": 44.339
+        "observed_120d_to_40d_drawdown_pct": 58.335
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null

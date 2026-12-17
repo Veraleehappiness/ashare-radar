@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-17T03:34:25.665864+08:00",
+  "generated_at": "2026-12-17T23:57:00.437850+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-17T03:34:24.678676+08:00",
+  "history_refresh_generated_at": "2026-12-17T23:56:59.045702+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,70 +68,30 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 3,
+  "signal_count": 1,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 3,
+    "bottom_reversal_v1": 1,
     "volume_breakout_v1": 0,
     "trend_pullback_v1": 0,
     "short_rebound_v1": 0
   },
   "signals": [
     {
-      "code": "300450",
-      "name": "先导智能",
+      "code": "002384",
+      "name": "东山精密",
       "strategy_id": "bottom_reversal_v1",
       "strategy_name": "底部反转",
-      "signal_date": "2026-12-16",
-      "reference_close": 29.8,
+      "signal_date": "2026-12-17",
+      "reference_close": 81.84,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 27.583,
-        "ma60": 30.3812,
-        "ma120": 32.4533,
-        "volume_ratio20": 1.964,
-        "prior_60d_close_high": 37.88,
-        "observed_120d_to_40d_drawdown_pct": 48.899
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "300058",
-      "name": "蓝色光标",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-12-16",
-      "reference_close": 12.42,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 11.8495,
-        "ma60": 12.4202,
-        "ma120": 13.0054,
-        "volume_ratio20": 1.381,
-        "prior_60d_close_high": 14.76,
-        "observed_120d_to_40d_drawdown_pct": 37.986
-      },
-      "execution": "信号收盘后才已知，不表示该收盘价可成交",
-      "forward_performance": null
-    },
-    {
-      "code": "688498",
-      "name": "源杰科技",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-12-16",
-      "reference_close": 816.0,
-      "price_adjustment": "none",
-      "status": "hypothesis_only",
-      "metrics": {
-        "ma20": 715.112,
-        "ma60": 948.7287,
-        "ma120": 1250.1517,
-        "volume_ratio20": 1.326,
-        "prior_60d_close_high": 1838.56,
-        "observed_120d_to_40d_drawdown_pct": 71.865
+        "ma20": 77.1655,
+        "ma60": 106.9842,
+        "ma120": 158.1729,
+        "volume_ratio20": 1.335,
+        "prior_60d_close_high": 198.12,
+        "observed_120d_to_40d_drawdown_pct": 76.421
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null

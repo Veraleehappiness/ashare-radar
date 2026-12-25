@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-25T00:41:42.887806+08:00",
+  "generated_at": "2026-12-26T00:45:15.006807+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-25T00:41:41.893089+08:00",
+  "history_refresh_generated_at": "2026-12-26T00:45:13.759127+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,13 +68,94 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 0,
+  "signal_count": 4,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 0,
+    "bottom_reversal_v1": 1,
     "volume_breakout_v1": 0,
-    "trend_pullback_v1": 0,
+    "trend_pullback_v1": 3,
     "short_rebound_v1": 0
   },
-  "signals": [],
+  "signals": [
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-25",
+      "reference_close": 54.93,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 54.7835,
+        "ma60": 53.7695,
+        "ma120": 53.6374,
+        "volume_ratio20": 0.844,
+        "prior_60d_close_high": 56.2,
+        "observed_120d_to_40d_drawdown_pct": 11.154
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601398",
+      "name": "工商银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-25",
+      "reference_close": 8.96,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 8.8815,
+        "ma60": 8.7378,
+        "ma120": 8.2601,
+        "volume_ratio20": 0.983,
+        "prior_60d_close_high": 9.4,
+        "observed_120d_to_40d_drawdown_pct": 13.909
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-25",
+      "reference_close": 7.69,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 7.5035,
+        "ma60": 7.4375,
+        "ma120": 7.0498,
+        "volume_ratio20": 0.815,
+        "prior_60d_close_high": 8.02,
+        "observed_120d_to_40d_drawdown_pct": 11.663
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "600111",
+      "name": "北方稀土",
+      "strategy_id": "bottom_reversal_v1",
+      "strategy_name": "底部反转",
+      "signal_date": "2026-12-25",
+      "reference_close": 36.01,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 34.166,
+        "ma60": 34.6032,
+        "ma120": 37.4226,
+        "volume_ratio20": 2.051,
+        "prior_60d_close_high": 37.06,
+        "observed_120d_to_40d_drawdown_pct": 37.958
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    }
+  ],
   "performance_evidence": "not tested — signals are hypotheses only"
 }

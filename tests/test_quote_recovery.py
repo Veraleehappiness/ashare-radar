@@ -56,6 +56,28 @@ class QuoteRecoveryTests(unittest.TestCase):
             _, provider = qr.fetch_quotes(sleep=lambda _: None)
         self.assertEqual(provider, "AKShare / 新浪")
 
+    def test_rate_limit_skips_repeated_primary_requests(self):
+        rate_limit = type("Push2RateLimitError", (RuntimeError,), {})
+        east = Mock(side_effect=rate_limit("blocked"))
+        module = types.SimpleNamespace(stock_zh_a_spot_em=east,
+                                       stock_zh_a_spot_sina=Mock(return_value=quotes()))
+        with patch.dict(sys.modules, {"akshare": module}):
+            _, provider = qr.fetch_quotes(sleep=lambda _: None)
+        self.assertEqual(provider, "AKShare / 新浪")
+        east.assert_called_once()
+
+    def test_timeout_does_not_overlap_retry_and_sina_gets_longer_window(self):
+        module = types.SimpleNamespace(stock_zh_a_spot_em=Mock(),
+                                       stock_zh_a_spot_sina=Mock())
+        with patch.dict(sys.modules, {"akshare": module}), patch.object(
+            qr, "bounded_call", side_effect=[TimeoutError("timeout"), quotes()]
+        ) as call:
+            _, provider = qr.fetch_quotes(sleep=lambda _: None)
+        self.assertEqual(provider, "AKShare / 新浪")
+        self.assertEqual(call.call_count, 2)
+        self.assertEqual(call.call_args_list[0].kwargs["timeout_seconds"], 90)
+        self.assertEqual(call.call_args_list[1].kwargs["timeout_seconds"], 180)
+
     def test_all_providers_unavailable(self):
         with patch.dict(sys.modules, {"akshare": types.SimpleNamespace()}):
             with self.assertRaisesRegex(RuntimeError, "拒绝以旧行情"):

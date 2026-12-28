@@ -12,9 +12,14 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
-from strategy_rules import STRATEGIES, evaluate_rules
-from prescreen import select_history_pool
-from quote_recovery import fetch_quotes
+if __package__ == "scripts":
+    from .strategy_rules import STRATEGIES, evaluate_rules
+    from .prescreen import select_history_pool
+    from .quote_recovery import fetch_daily_history, fetch_quotes
+else:
+    from strategy_rules import STRATEGIES, evaluate_rules
+    from prescreen import select_history_pool
+    from quote_recovery import fetch_daily_history, fetch_quotes
 
 TZ = ZoneInfo("Asia/Shanghai")
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,8 +72,7 @@ def snapshot():
     return x
 
 def completed_bars(code: str, now: datetime):
-    import akshare as ak
-    raw = ak.stock_zh_a_hist(
+    raw = fetch_daily_history(
         symbol=code, period="daily", start_date="20230101",
         end_date=now.strftime("%Y%m%d"), adjust=""
     )

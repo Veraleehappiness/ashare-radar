@@ -67,12 +67,15 @@ def run_alphasift():
 
 
 def daily_frame(symbol):
-    import akshare as ak
+    if __package__ == "scripts":
+        from .quote_recovery import fetch_daily_history
+    else:
+        from quote_recovery import fetch_daily_history
     import pandas as pd
     now = datetime.now(TZ)
     year = now.year - 5
     start = f"{year}{now.month:02d}{now.day:02d}"
-    df = ak.stock_zh_a_hist(
+    df = fetch_daily_history(
         symbol=symbol, period="daily", start_date=start,
         end_date=now.strftime("%Y%m%d"), adjust=""
     )

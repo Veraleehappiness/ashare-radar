@@ -24,9 +24,9 @@ def normalize_candidate(frame, provider):
     turnover = pd.to_numeric(raw["成交额"], errors="coerce")
     good_codes = codes.str.fullmatch(r"\d{6}")
     eligible = good_codes & prices.gt(0) & turnover.ge(0)
-    if eligible.sum() < MIN_VALID_QUOTES:
+    if codes[eligible].nunique() < MIN_VALID_QUOTES:
         raise ValueError(
-            f"{provider}: only {int(eligible.sum())} valid snapshots "
+            f"{provider}: only {int(codes[eligible].nunique())} unique valid snapshots "
             f"(6digit={int(good_codes.sum())}, price>0={int(prices.gt(0).sum())},"
             f" amount>=0={int(turnover.ge(0).sum())}); "
             f"first_raw_code={str(frame['代码'].iloc[0])[:30] if len(frame) else 'empty'}"
@@ -59,13 +59,35 @@ def bounded_call(fn, timeout_seconds=28):
     return payload
 
 
+def resolve_akshare_callable(module, *names):
+    """Prefer current API names; older supported versions may use the alias."""
+    for name in names:
+        fn = getattr(module, name, None)
+        if callable(fn):
+            return fn
+    raise AttributeError("AKShare interface unavailable: " + ", ".join(names))
+
+
+def fetch_daily_history(**kwargs):
+    import akshare as ak
+    fn = resolve_akshare_callable(ak, "stock_zh_a_hist_em", "stock_zh_a_hist")
+    return bounded_call(lambda: fn(**kwargs))
+
+
 def fetch_quotes(sleep=time.sleep):
     import akshare as ak
     errors = []
-    for provider, fn, attempts in [
-        ("AKShare / 东方财富", ak.stock_zh_a_spot_em, 3),
-        ("AKShare / 新浪", ak.stock_zh_a_spot, 2),
+    for provider, names, attempts in [
+        ("AKShare / 东方财富", ("stock_zh_a_spot_em",), 3),
+        ("AKShare / 新浪", ("stock_zh_a_spot_sina", "stock_zh_a_spot"), 2),
     ]:
+        # Resolve inside the protected provider loop: a removed fallback must
+        # never prevent a healthy primary provider from running.
+        try:
+            fn = resolve_akshare_callable(ak, *names)
+        except Exception as exc:
+            errors.append(f"{provider}: {type(exc).__name__}: {str(exc)[:160]}")
+            continue
         for attempt in range(attempts):
             try:
                 return normalize_candidate(bounded_call(fn), provider), provider

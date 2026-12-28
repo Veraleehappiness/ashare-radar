@@ -77,9 +77,9 @@ def fetch_daily_history(**kwargs):
 def fetch_quotes(sleep=time.sleep):
     import akshare as ak
     errors = []
-    for provider, names, attempts in [
-        ("AKShare / 东方财富", ("stock_zh_a_spot_em",), 3),
-        ("AKShare / 新浪", ("stock_zh_a_spot_sina", "stock_zh_a_spot"), 2),
+    for provider, names, attempts, timeout in [
+        ("AKShare / 东方财富", ("stock_zh_a_spot_em",), 3, 90),
+        ("AKShare / 新浪", ("stock_zh_a_spot_sina", "stock_zh_a_spot"), 2, 180),
     ]:
         # Resolve inside the protected provider loop: a removed fallback must
         # never prevent a healthy primary provider from running.
@@ -90,11 +90,15 @@ def fetch_quotes(sleep=time.sleep):
             continue
         for attempt in range(attempts):
             try:
-                return normalize_candidate(bounded_call(fn), provider), provider
+                return normalize_candidate(bounded_call(fn, timeout_seconds=timeout), provider), provider
             except Exception as exc:
                 errors.append(
                     f"{provider}[{attempt+1}]: {type(exc).__name__}: {str(exc)[:160]}"
                 )
+                # Do not hammer a rate-limited server or launch another request
+                # while a timed-out daemon thread may still be running.
+                if type(exc).__name__ == "Push2RateLimitError" or isinstance(exc, TimeoutError):
+                    break
                 if attempt + 1 < attempts:
                     sleep(2**attempt)
     raise RuntimeError("所有实时行情数据源均不可用；拒绝以旧行情伪装成最新数据。 " + " | ".join(errors))

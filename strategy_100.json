@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "status": "partial",
-  "generated_at": "2026-12-29T04:15:17.306671+08:00",
+  "generated_at": "2026-12-30T01:28:37.942261+08:00",
   "scope": "仅冻结的100只样本股票，非全市场；四套研究策略，非真实交易或收益保证",
   "pool_source_snapshot_at": "2026-10-14T02:22:36.494577+08:00",
-  "history_refresh_generated_at": "2026-12-29T04:15:16.345492+08:00",
+  "history_refresh_generated_at": "2026-12-30T01:28:36.961241+08:00",
   "attempted": 100,
   "evaluated": 96,
   "stale_or_short": [
@@ -68,28 +68,68 @@
       "required_data": "至少130根已完成日K线"
     }
   ],
-  "signal_count": 2,
+  "signal_count": 5,
   "signal_count_by_strategy": {
-    "bottom_reversal_v1": 1,
+    "bottom_reversal_v1": 0,
     "volume_breakout_v1": 0,
-    "trend_pullback_v1": 1,
+    "trend_pullback_v1": 5,
     "short_rebound_v1": 0
   },
   "signals": [
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-29",
+      "reference_close": 55.33,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 54.705,
+        "ma60": 53.8617,
+        "ma120": 53.7311,
+        "volume_ratio20": 0.927,
+        "prior_60d_close_high": 56.2,
+        "observed_120d_to_40d_drawdown_pct": 10.459
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "603259",
+      "name": "药明康德",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-29",
+      "reference_close": 156.35,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 152.382,
+        "ma60": 149.5718,
+        "ma120": 148.3427,
+        "volume_ratio20": 0.919,
+        "prior_60d_close_high": 167.34,
+        "observed_120d_to_40d_drawdown_pct": 22.765
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
     {
       "code": "600150",
       "name": "中国船舶",
       "strategy_id": "trend_pullback_v1",
       "strategy_name": "趋势回踩修复",
-      "signal_date": "2026-12-28",
-      "reference_close": 36.8,
+      "signal_date": "2026-12-29",
+      "reference_close": 36.83,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 36.055,
-        "ma60": 35.667,
-        "ma120": 35.6045,
-        "volume_ratio20": 0.955,
+        "ma20": 36.12,
+        "ma60": 35.6317,
+        "ma120": 35.5978,
+        "volume_ratio20": 0.759,
         "prior_60d_close_high": 39.81,
         "observed_120d_to_40d_drawdown_pct": 19.43
       },
@@ -97,21 +137,41 @@
       "forward_performance": null
     },
     {
-      "code": "002709",
-      "name": "天赐材料",
-      "strategy_id": "bottom_reversal_v1",
-      "strategy_name": "底部反转",
-      "signal_date": "2026-12-28",
-      "reference_close": 24.7,
+      "code": "601398",
+      "name": "工商银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-29",
+      "reference_close": 8.93,
       "price_adjustment": "none",
       "status": "hypothesis_only",
       "metrics": {
-        "ma20": 24.3505,
-        "ma60": 26.447,
-        "ma120": 31.6087,
-        "volume_ratio20": 1.686,
-        "prior_60d_close_high": 35.68,
-        "observed_120d_to_40d_drawdown_pct": 60.293
+        "ma20": 8.8695,
+        "ma60": 8.7632,
+        "ma120": 8.2907,
+        "volume_ratio20": 0.821,
+        "prior_60d_close_high": 9.4,
+        "observed_120d_to_40d_drawdown_pct": 13.909
+      },
+      "execution": "信号收盘后才已知，不表示该收盘价可成交",
+      "forward_performance": null
+    },
+    {
+      "code": "601288",
+      "name": "农业银行",
+      "strategy_id": "trend_pullback_v1",
+      "strategy_name": "趋势回踩修复",
+      "signal_date": "2026-12-29",
+      "reference_close": 7.74,
+      "price_adjustment": "none",
+      "status": "hypothesis_only",
+      "metrics": {
+        "ma20": 7.503,
+        "ma60": 7.4637,
+        "ma120": 7.0789,
+        "volume_ratio20": 1.09,
+        "prior_60d_close_high": 8.02,
+        "observed_120d_to_40d_drawdown_pct": 11.663
       },
       "execution": "信号收盘后才已知，不表示该收盘价可成交",
       "forward_performance": null
